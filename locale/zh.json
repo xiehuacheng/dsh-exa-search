@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Exa 网络搜索",
+    "description": "把 dsh 的网络搜索接到 Exa 的公开 MCP 端点，无需 API key"
+  }
+}

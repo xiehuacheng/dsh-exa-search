@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Exa web search",
+    "description": "Connect DSH web search to Exa's public MCP endpoint without an API key."
+  }
+}
