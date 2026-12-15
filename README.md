@@ -1,11 +1,13 @@
 # @orange/dsh-exa-search
 
+> 这个仓库已并入 [`dsh-plugins`](https://github.com/xiehuacheng/dsh-plugins) monorepo，新位置：[`packages/dsh-exa-search`](https://github.com/xiehuacheng/dsh-plugins/tree/main/packages/dsh-exa-search)。
+
 把 dsh 的网络搜索接到 **Exa 的公开 MCP 端点**。无需 API key、无需充值、不依赖任何模型的搜索能力。
 
 ## 安装
 
 ```bash
-dsh plugin --profile web add github:xiehuacheng/dsh-exa-search
+dsh plugin --profile web add 'github:xiehuacheng/dsh-plugins#path:/packages/dsh-exa-search'
 ```
 
 也可以在 Plugins 页面的 **Add plugin** 里粘贴这个地址。
